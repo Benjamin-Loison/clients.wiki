@@ -1,0 +1,1 @@
+I confirm that the synchronization, at least between a web-browser and the iOS app, happens in realtime without doing anything.
